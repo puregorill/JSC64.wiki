@@ -1,6 +1,6 @@
 <details>
 
-**<summary>Language</summary>**_
+**<summary>Language</summary>**
 
 <details>
 
