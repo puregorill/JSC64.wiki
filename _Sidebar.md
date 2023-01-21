@@ -1,17 +1,16 @@
 <details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
 
-**<summary>Language</summary>**
-
-<details>
-<summary>let</summary>
-
-* [Home](https://github.com/puregorill/JSC64/wiki)
-
+  ### Some Code
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
 </details>
-<details>
-<summary>let22</summary>
-[Home](https://github.com/puregorill/JSC64/wiki)
-
-</details>
-</details>
-
