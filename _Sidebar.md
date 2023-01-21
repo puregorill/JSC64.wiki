@@ -5,7 +5,7 @@
 
 **<summary>Math expressions</summary>**
 
-* [Home](https://github.com/puregorill/JSC64/wiki)
+[Home](https://github.com/puregorill/JSC64/wiki)
 
 </details>
 
