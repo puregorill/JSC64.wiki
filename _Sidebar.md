@@ -1,6 +1,6 @@
 <details>
 
-<summary>**Click me**</summary>
+<summary>Language</summary>
 
 * [Home](https://github.com/puregorill/JSC64/wiki)
 
