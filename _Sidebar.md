@@ -1,7 +1,6 @@
 <details>
 
 **<summary>Language</summary>**
-
 <details>
 
 **<summary>Math expressions</summary>**
