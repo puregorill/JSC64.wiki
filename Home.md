@@ -30,6 +30,8 @@ You can compile the testfile or type something yourself (or copy and paste) in t
 
 If you want to run the generated assembly code (it is kind of ACME style), then I recommend to copy and paste it into C64Studio. From there you can build the binary code and run it directly with e.g. the C64 emulator VICE. Both can be found with a few mouse clicks via google.
 
+Better follow the [quick start tutorial](https://github.com/puregorill/JSC64/wiki/1.-Quick-start-tutorial,-development-log).
+
 <br />
 
 [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) is a Commodore development system for Windows on the PC.
@@ -41,3 +43,4 @@ ACME is a free crossassembler. It supports NMOS 6502 and more processors. The AC
 # One word of warning
 
 English is not my native language, I use translation software along with my own not so bad English skills. Nevertheless, I'm afraid some wording may be strange (from time to time).
+
