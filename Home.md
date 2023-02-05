@@ -44,3 +44,13 @@ ACME is a free crossassembler. It supports NMOS 6502 and more processors. The AC
 
 English is not my native language, I use translation software along with my own not so bad English skills. Nevertheless, I'm afraid some wording may be strange (from time to time).
 
+# Project progress
+
+### 2023-01-25
+The mathematical parser already works correctly for "dbytes" and the operators "+" and "-".  
+It does some minor optimizations on the code.  The pattern "sta \_T0\_: lda \_T0\_" is deleted. \_T0\_ is a temporary variable for expression calculation. The result remains in the accumulator anyway and therefore does not have to be saved first and then reloaded.
+### 2023-01-29
+Added operators "<<" and ">>" for "dbytes". 
+Added including "macro.asm" and "runtime.asm".
+### 2023-02-05
+The mathematical parser now works for "dbyte" and the operators "<< >> + - / *", all on an 8-bit basis. Macros and runtime procedures exist for this, which are included in the programme if they are needed. The list of runtime macros/procedures now includes "runtime.asm", "macro.asm", "def64.asm", "messages.asm".
