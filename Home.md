@@ -57,6 +57,6 @@ Added including "macro.asm" and "runtime.asm".
 ### 2023-02-05
 The mathematical parser now works for "dbyte" and "byte" and the operators "<< >> + - / *", all on an 8-bit basis. Macros and runtime procedures exist for this, which are included in the programm if they are needed. The list of runtime macros/procedures now includes "runtime.asm", "macro.asm", "def64.asm", "messages.asm".
 ### 2023-02-09
-Refactoring of the let code to multiple files. 
-Math parser now works for "word" with operator "+". 
+Refactoring of the let code to multiple files.  
+Math parser now works for "word" with operator "+".  
 Optimization of "emitLDA" and "emitSTA" so that the same operand is not loaded twice unnecessarily.
