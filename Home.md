@@ -60,5 +60,6 @@ Macros and runtime procedures exist for this, which are included in the programm
 ### 2023-02-09
 Refactoring of the "let" code to multiple source files.  
 Math parser now works for "word" with operator "+".  
-Math parser for "byte" and "dbyte" is getting close to being complete.  Operators "+ - * / & | ^ << >>" are implemented on "byte" and "dbyte" level.
+Math parser for "byte" and "dbyte" is getting close to being complete.  
+Operators "+ - * / & | ^ << >>" are implemented on "byte" and "dbyte" level.
 Optimization of "emitLDA" and "emitSTA" so that the same operand is not loaded twice unnecessarily.
