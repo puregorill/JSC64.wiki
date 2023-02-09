@@ -26,7 +26,7 @@ But I have to stand by that, OOP style was never mine and I could never figure o
   
 # How can you execute JSC64?
 
-Just start <main.html> in a browser, and the rest of it should be pretty self-explanatory.
+Just start <main...html> (there are 2 versions to choose from) in a browser, and the rest of it should be pretty self-explanatory.
 
 You can compile the testfile or type something yourself (or copy and paste) in the left text field.
 
